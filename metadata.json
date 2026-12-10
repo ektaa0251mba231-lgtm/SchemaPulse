@@ -1,0 +1,6 @@
+{
+  "name": "SchemaPulse",
+  "description": "Browser-based CSV and Excel dataset profiler paired with Gemini-powered data quality diagnostics, preprocessing plans, ranked ML algorithm recommendations, and downloadable JSON reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
